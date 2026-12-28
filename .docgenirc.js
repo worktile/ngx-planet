@@ -2,13 +2,27 @@
  * @type {import('@docgeni/core').DocgeniConfig}
  */
 module.exports = {
-    mode: 'full',
     title: 'Planet',
     description: '微前端解决方案',
     docsDir: 'docs',
     defaultLocale: 'zh-cn',
     repoUrl: 'https://github.com/worktile/ngx-planet',
     logoUrl: 'assets/images/planet.png',
+    theme: './.docgeni/theme',
+    appearance: true,
+    themeConfig: {
+        layout: 'site',
+        navbar: {
+            nav: true,
+            actions: true
+        },
+        toc: 'content',
+        footer: 'Open-source MIT Licensed | Copyright © 2020-present<br />Powered by PingCode',
+        search: {
+            disable: false,
+            provider: 'local'
+        }
+    },
     navs: [
         null,
         {
@@ -31,6 +45,5 @@ module.exports = {
                 }
             }
         }
-    ],
-    footer: 'Open-source MIT Licensed | Copyright © 2020-present<br />Powered by PingCode'
+    ]
 };

@@ -24,5 +24,6 @@
     "strict": false,
     "ignoreDeprecations": "6.0"
   },
-  "angularCompilerOptions": {}
+  "angularCompilerOptions": {},
+  "exclude": ["node_modules", "dist", ".docgeni/site"]
 }
