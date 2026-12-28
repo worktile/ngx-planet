@@ -1,6 +1,6 @@
 # ngx-planet
 
-[![CircleCI](https://circleci.com/gh/worktile/ngx-planet.svg?style=shield)](https://circleci.com/gh/worktile/ngx-planet)
+[![CI](https://github.com/worktile/ngx-planet/actions/workflows/ci.yml/badge.svg)](https://github.com/worktile/ngx-planet/actions/workflows/ci.yml)
 [![Coverage Status][coveralls-image]][coveralls-url]
 [![npm (scoped)](https://img.shields.io/npm/v/@worktile/planet?style=flat)](https://www.npmjs.com/package/@worktile/planet)
 [![npm](https://img.shields.io/npm/dm/@worktile/planet)](https://www.npmjs.com/package/@worktile/planet)
@@ -357,16 +357,18 @@ output: { jsonpFunction: "app1" }
 ## Development
 
 ```
-npm run start // open http://localhost:3000
+pnpm install
+
+pnpm run start // open http://localhost:3000
 
 or
 
-npm run serve:portal // 3000
-npm run serve:app1 // 3001
-npm run serve:app2 // 3002
+pnpm run serve:portal // 3000
+pnpm run serve:app1 // 3001
+pnpm run serve:app2 // 3002
 
 // test
-npm run test
+pnpm run test
 ```
 
 ## Contributors ✨

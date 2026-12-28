@@ -11,10 +11,12 @@
     "ngx micro front-end",
     "ngx planet"
   ],
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0",
-    "npm": ">=7.0.0",
-    "yarn": "Please use npm instead of yarn to install dependencies"
+    "pnpm": ">=11.0.0",
+    "npm": "Please use pnpm instead of npm to install dependencies",
+    "yarn": "Please use pnpm instead of yarn to install dependencies"
   },
   "scripts": {
     "ng": "ng",
@@ -37,8 +39,8 @@
     "build:standalone:prod": "ng build standalone-app --configuration production --base-href=/static/standalone/",
     "changelog": "conventional-changelog -p angular -i CHANGELOG.md -s --pkg ./packages/planet/package.json",
     "build": "ng build planet && cpx \"./README.md\" dist/planet && cpx \"./CHANGELOG.md\" dist/planet && cpx \"./LICENSE\" dist/planet",
-    "build:demo": "npm run build:app1 && npm run build:app2 && npm run build:portal && npm run build:standalone",
-    "build:demo:prod": "npm run build:app1:prod && npm run build:app2:prod && npm run build:portal && npm run build:standalone:prod",
+    "build:demo": "pnpm run build:app1 && pnpm run build:app2 && pnpm run build:portal && pnpm run build:standalone",
+    "build:demo:prod": "pnpm run build:app1:prod && pnpm run build:app2:prod && pnpm run build:portal && pnpm run build:standalone:prod",
     "test": "ng test planet",
     "lint": "ng lint planet",
     "pretty": "pretty-quick",
@@ -48,8 +50,8 @@
     "// release": "standard-version",
     "pub-only": "cd dist/planet && npm publish --access=public",
     "pub-only-next": "cd dist/planet && npm publish --tag next --access=public",
-    "pub": "wpm publish && npm run pub-only",
-    "pub-next": "wpm publish && npm run pub-only-next",
+    "pub": "wpm publish && pnpm run pub-only",
+    "pub-next": "wpm publish && pnpm run pub-only-next",
     "pub-demo-git": "cp ./package.json ./dist & wpm git-publish --source ./dist --name ngx-planet-demo-site --organization worktile",
     "contributors:init": "all-contributors init",
     "contributors:add": "all-contributors add",
@@ -69,6 +71,7 @@
     "@angular/platform-browser-dynamic": "^22.1.4",
     "@angular/router": "^22.1.4",
     "date-fns": "^4.1.0",
+    "debug": "^4.4.3",
     "@date-fns/tz": "1.2.0",
     "@tethys/icons": "^1.4.23",
     "ngx-tethys": "22.0.0",
@@ -109,6 +112,7 @@
     "conventional-changelog-cli": "^2.0.12",
     "coveralls": "^3.0.6",
     "cpx": "^1.5.0",
+    "docsearch.js": "2.6.3",
     "esbuild-plugin-manifest": "^1.0.3",
     "eslint": "^10.9.1",
     "husky": "^2.4.1",
@@ -122,8 +126,13 @@
     "karma-jasmine-html-reporter": "~2.0.0",
     "ng-packagr": "^22.1.1",
     "npm-run-all": "^4.1.5",
+    "postcss": "^8.5.26",
+    "postcss-loader": "^8.2.1",
     "prettier": "^3.0.0",
     "pretty-quick": "^4.0.0",
+    "prismjs": "^1.30.0",
+    "sass": "^1.97.3",
+    "sass-loader": "^17.0.0",
     "standard-version": "^9.5.0",
     "ts-node": "~7.0.0",
     "typescript": "~6.0.3",
@@ -139,7 +148,6 @@
   "standard-version": {
     "bumpFiles": [
       "package.json",
-      "package-lock.json",
       "packages/planet/package.json"
     ],
     "header": "Changelog\nAll notable changes to ngx-planet will be documented in this file.\n",
