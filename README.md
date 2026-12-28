@@ -1,6 +1,6 @@
 # ngx-planet
 
-[![CircleCI](https://circleci.com/gh/worktile/ngx-planet.svg?style=shield)](https://circleci.com/gh/worktile/ngx-planet)
+[![CI](https://github.com/worktile/ngx-planet/actions/workflows/ci.yml/badge.svg)](https://github.com/worktile/ngx-planet/actions/workflows/ci.yml)
 [![Coverage Status][coveralls-image]][coveralls-url]
 [![npm (scoped)](https://img.shields.io/npm/v/@worktile/planet?style=flat)](https://www.npmjs.com/package/@worktile/planet)
 [![npm](https://img.shields.io/npm/dm/@worktile/planet)](https://www.npmjs.com/package/@worktile/planet)

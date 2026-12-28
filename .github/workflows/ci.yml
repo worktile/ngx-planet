@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [master, 'v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Keep the pull request head commit available for coverage reporting.
+          fetch-depth: 2
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+      - name: Use Node.js 24
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: |
+          node --version
+          pnpm --version
+          google-chrome --version
+          which google-chrome
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run test --no-watch --no-progress --browsers=ChromeHeadlessCI
+      - run: pnpm run lint
+      - run: pnpm run report-coverage
+        env:
+          COVERALLS_GIT_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+          COVERALLS_GIT_BRANCH: ${{ github.head_ref || github.ref_name }}
+          CI_PULL_REQUEST: ${{ github.event.pull_request.number }}
