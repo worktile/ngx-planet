@@ -14,12 +14,12 @@ jobs:
           google-chrome --version
           which google-chrome
       - restore_cache:
-          key: ngx-planet-{{ .Branch }}-{{ checksum "package-lock.json" }}
-      - run: npm install --force
+          key: ngx-planet-{{ .Branch }}-{{ checksum "pnpm-lock.yaml" }}
+      - run: corepack enable && pnpm install --frozen-lockfile
       - save_cache:
-          key: ngx-planet-{{ .Branch }}-{{ checksum "package-lock.json" }}
+          key: ngx-planet-{{ .Branch }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - 'node_modules'
-      - run: npm run test -- --no-watch --no-progress --browsers=ChromeHeadless
-      - run: npm run lint
-      - run: npm run report-coverage
+      - run: pnpm run test --no-watch --no-progress --browsers=ChromeHeadless
+      - run: pnpm run lint
+      - run: pnpm run report-coverage

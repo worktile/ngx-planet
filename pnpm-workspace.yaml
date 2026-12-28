@@ -1,0 +1,8 @@
+allowBuilds:
+  '@parcel/watcher': true
+  core-js: false
+  esbuild: true
+  fsevents: false
+  husky: true
+  lmdb: true
+  msgpackr-extract: true

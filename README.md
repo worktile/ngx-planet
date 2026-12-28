@@ -357,16 +357,18 @@ output: { jsonpFunction: "app1" }
 ## Development
 
 ```
-npm run start // open http://localhost:3000
+pnpm install
+
+pnpm run start // open http://localhost:3000
 
 or
 
-npm run serve:portal // 3000
-npm run serve:app1 // 3001
-npm run serve:app2 // 3002
+pnpm run serve:portal // 3000
+pnpm run serve:app1 // 3001
+pnpm run serve:app2 // 3002
 
 // test
-npm run test
+pnpm run test
 ```
 
 ## Contributors ✨
