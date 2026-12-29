@@ -2,7 +2,7 @@
 hero:
   title: Planet
   description: Angular 框架下无懈可击的微前端框架和一体化解决方案
-  banner: https://cdn.pingcode.com/open-sources/ngx-planet/banner.png
+  banner: ./assets/images/banner.png
   actions:
     - text: 快速开始 →
       link: guides/getting-started

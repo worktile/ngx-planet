@@ -50,7 +50,7 @@ $ yarn add @worktile/planet
 
 [Try out our live demo](http://planet-examples.ngnice.com)
 
-![ngx-planet-micro-front-end.gif](https://cdn.pingcode.com/open-sources/ngx-planet/ngx-planet-micro-front-end.gif)
+![ngx-planet-micro-front-end.gif](http://planet.ngnice.com/assets/images/ngx-planet-micro-front-end.gif)
 
 ## Usage
 
