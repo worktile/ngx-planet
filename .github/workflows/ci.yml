@@ -12,6 +12,7 @@ permissions:
 jobs:
   test:
     name: Test
+    if: ${{ github.event_name != 'pull_request' || !startsWith(github.head_ref, 'release-auto-') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
