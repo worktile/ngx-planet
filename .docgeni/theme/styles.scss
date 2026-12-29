@@ -208,6 +208,7 @@ body.dg-theme-planet {
 .planet-home .planet-btn--primary {
     color: #fff;
     background: linear-gradient(120deg, var(--planet-brand) 0%, #2d7ff0 60%, var(--planet-cyan) 100%);
+    background-origin: border-box;
     box-shadow: 0 12px 28px rgba(59, 109, 246, 0.32);
 }
 
