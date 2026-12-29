@@ -7,8 +7,8 @@ allowBuilds:
   lmdb: true
   msgpackr-extract: true
 minimumReleaseAgeExclude:
-  - '@docgeni/cli@3.1.0-next.3'
-  - '@docgeni/core@3.1.0-next.3'
-  - '@docgeni/ngdoc@3.1.0-next.3'
-  - '@docgeni/template@3.1.0-next.3'
-  - '@docgeni/toolkit@3.1.0-next.3'
+  - '@docgeni/cli@3.1.0-next.3 || 3.1.0-next.4'
+  - '@docgeni/core@3.1.0-next.3 || 3.1.0-next.4'
+  - '@docgeni/ngdoc@3.1.0-next.3 || 3.1.0-next.4'
+  - '@docgeni/template@3.1.0-next.3 || 3.1.0-next.4'
+  - '@docgeni/toolkit@3.1.0-next.3 || 3.1.0-next.4'

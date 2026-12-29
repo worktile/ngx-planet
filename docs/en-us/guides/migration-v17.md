@@ -1,6 +1,7 @@
 ---
 title: v17 Migration Guide
 order: 1000
+hidden: true
 ---
 
 ## Before You Begin

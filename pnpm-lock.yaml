@@ -109,11 +109,11 @@ importers:
         specifier: ^7.5.0
         version: 7.6.0
       '@docgeni/cli':
-        specifier: 3.1.0-next.3
-        version: 3.1.0-next.3(fc3216c468dfecb726a0bee31f7d603c)
+        specifier: 3.1.0-next.4
+        version: 3.1.0-next.4(fc3216c468dfecb726a0bee31f7d603c)
       '@docgeni/template':
-        specifier: 3.1.0-next.3
-        version: 3.1.0-next.3(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)
+        specifier: 3.1.0-next.4
+        version: 3.1.0-next.4(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)
       '@docsearch/css':
         specifier: 5.3.0
         version: 5.3.0
@@ -1271,23 +1271,23 @@ packages:
     resolution: {integrity: sha512-Xc3VhU02wqZ1HvHRJUwL09HkZSTvidqY5Ya0NXBSYOxAp+Ln9dcJr9fySI+CkONzP3PekQo9WdzCv0PGER/mOA==}
     engines: {node: '>=14.17.0'}
 
-  '@docgeni/cli@3.1.0-next.3':
-    resolution: {integrity: sha512-etAwMb9YRIsTO5mabrYiPlmGb996VRM76vZlvuIkW2TNyOrw11i7IYwrXLN/UI8dAebQGYApNMjmxSbKrER8QA==}
+  '@docgeni/cli@3.1.0-next.4':
+    resolution: {integrity: sha512-Br7x9eOV55nTEN3I8UwDcY+5lV4M9K9539vbBbg4BZl5U2xv1uNxGl65MeGD+wXsX+jjyupwBKkPWY8pNUydMw==}
     hasBin: true
 
-  '@docgeni/core@3.1.0-next.3':
-    resolution: {integrity: sha512-BayhfhM+K6760fLG64S4GvP1eE3Sa3Te09VWv/f3HWr9ntY2DvEyMPmTiPyXwFrswPX3aG4xNAO7NOEGEcGaFQ==}
+  '@docgeni/core@3.1.0-next.4':
+    resolution: {integrity: sha512-xTLiIcPYVxw4KEYWprRAW4W2ED2lSWcO6P22kn4kN6WFKwAezNJDQ02xTdi015K+O9BqifSGAq3ymov6ptI9Ng==}
     peerDependencies:
       less: ^4.0.0
     peerDependenciesMeta:
       less:
         optional: true
 
-  '@docgeni/ngdoc@3.1.0-next.3':
-    resolution: {integrity: sha512-RZMkxfZlZbv8tpeyM1MVDaZJChUuC5bDxIZecHYZWnhVQWeplsv6+RoI7K2xZH4goM0hVQZODhfHhtm/pTEtMg==}
+  '@docgeni/ngdoc@3.1.0-next.4':
+    resolution: {integrity: sha512-TLe5L7sHNtaQd968+nzBme+Ii0GH1TzTFj9VeYXhkGz9hWTMTAxnapx91LZuY3sszi2tsZg5HFdD5K19yiSfaA==}
 
-  '@docgeni/template@3.1.0-next.3':
-    resolution: {integrity: sha512-RMLQttfATvo0fwesVacy6JVxNRaPaxzGvCTKcDjORsjjCv+F2Aj5R76HPhAGxXmtuwQa/f084VQUGcyHLd7big==}
+  '@docgeni/template@3.1.0-next.4':
+    resolution: {integrity: sha512-aG3wUGpB95a30i4H+uZW22WI+mzHUNhSUTYYFH0VBxMq/lH/SSSULgKhYWug4vA8CMqIq18xaErobh7SFt29hg==}
     peerDependencies:
       '@docsearch/css': '*'
       '@docsearch/js': '*'
@@ -1295,8 +1295,8 @@ packages:
   '@docgeni/toolkit@2.6.0':
     resolution: {integrity: sha512-EqcGNlPPbKkOxbQgvcwv+3bRC6qEmEw3n0PFVH/hBJe4jVJjN3AnplH0Z3uM+brWny4zFUZJh9CcYNfDOLqV1w==}
 
-  '@docgeni/toolkit@3.1.0-next.3':
-    resolution: {integrity: sha512-X3hJsNvtjShHJolYE/LLGfyIG+ikzA3hZbLJ8oDWzXG7UNPMLpyIo4kOmLiPjyMnbw7ycJXI8PCPaDYjKoSTWQ==}
+  '@docgeni/toolkit@3.1.0-next.4':
+    resolution: {integrity: sha512-c1/PQhz3FddjGuEggTCrbMs7MFW0X7g6dAf6/NuOrgFa/kT8jdIbQ9hn+9BOl8zg8KP/uRAoijteBc4ayvUPDA==}
 
   '@docsearch/css@5.3.0':
     resolution: {integrity: sha512-eIyOZuMAuiJpPe9uu1sQF1Viw15ESnPQQ3hStnS3511jYoSfTKtBy9mqterIVUxfU6teaORCygJ+T9D4IFRFVQ==}
@@ -10263,13 +10263,13 @@ snapshots:
 
   '@discoveryjs/json-ext@1.1.0': {}
 
-  '@docgeni/cli@3.1.0-next.3(fc3216c468dfecb726a0bee31f7d603c)':
+  '@docgeni/cli@3.1.0-next.4(fc3216c468dfecb726a0bee31f7d603c)':
     dependencies:
       '@angular-devkit/schematics': 21.2.5(chokidar@3.6.0)
       '@angular-devkit/schematics-cli': 21.2.5(@types/node@26.4.0)(chokidar@3.6.0)
-      '@docgeni/core': 3.1.0-next.3(0279fa74973f1073b2ecb693146643d9)
-      '@docgeni/template': 3.1.0-next.3(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)
-      '@docgeni/toolkit': 3.1.0-next.3(supports-color@8.1.1)
+      '@docgeni/core': 3.1.0-next.4(0279fa74973f1073b2ecb693146643d9)
+      '@docgeni/template': 3.1.0-next.4(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)
+      '@docgeni/toolkit': 3.1.0-next.4(supports-color@8.1.1)
       '@schematics/angular': 21.2.5(chokidar@3.6.0)
       chokidar: 3.6.0
       cosmiconfig: 9.0.2(typescript@6.0.3)
@@ -10312,13 +10312,13 @@ snapshots:
       - typescript
       - vitest
 
-  '@docgeni/core@3.1.0-next.3(0279fa74973f1073b2ecb693146643d9)':
+  '@docgeni/core@3.1.0-next.4(0279fa74973f1073b2ecb693146643d9)':
     dependencies:
       '@angular-devkit/core': 21.2.22(chokidar@3.6.0)
       '@angular-devkit/schematics': 21.2.5(chokidar@3.6.0)
       '@angular/build': 21.2.22(e57842209d3656299b8ee2be8ca0ae55)
-      '@docgeni/ngdoc': 3.1.0-next.3(chokidar@3.6.0)(supports-color@8.1.1)
-      '@docgeni/toolkit': 3.1.0-next.3(supports-color@8.1.1)
+      '@docgeni/ngdoc': 3.1.0-next.4(chokidar@3.6.0)(supports-color@8.1.1)
+      '@docgeni/toolkit': 3.1.0-next.4(supports-color@8.1.1)
       '@schematics/angular': 21.2.5(chokidar@3.6.0)
       '@types/text-table': 0.2.5
       ansi-colors: 4.1.3
@@ -10371,17 +10371,17 @@ snapshots:
       - typescript
       - vitest
 
-  '@docgeni/ngdoc@3.1.0-next.3(chokidar@3.6.0)(supports-color@8.1.1)':
+  '@docgeni/ngdoc@3.1.0-next.4(chokidar@3.6.0)(supports-color@8.1.1)':
     dependencies:
       '@angular-devkit/core': 21.2.22(chokidar@3.6.0)
-      '@docgeni/toolkit': 3.1.0-next.3(supports-color@8.1.1)
+      '@docgeni/toolkit': 3.1.0-next.4(supports-color@8.1.1)
       ts-morph: 12.1.0
       typescript: 6.0.3
     transitivePeerDependencies:
       - chokidar
       - supports-color
 
-  '@docgeni/template@3.1.0-next.3(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)':
+  '@docgeni/template@3.1.0-next.4(@docsearch/css@5.3.0)(@docsearch/js@5.3.0)':
     dependencies:
       '@docsearch/css': 5.3.0
       '@docsearch/js': 5.3.0
@@ -10413,7 +10413,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@docgeni/toolkit@3.1.0-next.3(supports-color@8.1.1)':
+  '@docgeni/toolkit@3.1.0-next.4(supports-color@8.1.1)':
     dependencies:
       '@angular-devkit/core': 21.2.22(chokidar@3.6.0)
       camelcase: 6.3.0
