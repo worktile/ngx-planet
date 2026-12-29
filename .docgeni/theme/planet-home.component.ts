@@ -1,6 +1,41 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/template';
 
+const HOME_COPY = {
+    'zh-cn': {
+        angularNative: '与 Angular 路由、依赖注入和生命周期深度集成',
+        productionReady: '支撑 PingCode 企业级产品稳定上线多年',
+        fullFeatured: '预加载、沙箱隔离、应用通信与组件渲染',
+        featuresTitle: '为复杂企业级应用而生的微前端框架',
+        featuresDescription: '从路由同步到样式隔离，Planet 提供构建生产级 Angular 微前端架构所需的核心能力。',
+        startTitle: '几行配置，快速接入',
+        startDescription: '安装 @worktile/planet，按照指南完成主应用与子应用的注册，即可开始体验 Angular 微前端开发。',
+        gettingStarted: '快速开始',
+        gettingStartedText: '从零搭建第一个 Planet 微前端应用',
+        concepts: '核心概念',
+        conceptsText: '了解 Planet 的架构设计与使用场景',
+        examples: '在线示例',
+        examplesText: '查看包含完整功能的示例应用'
+    },
+    'en-us': {
+        angularNative: 'Deeply integrated with Angular routing, dependency injection, and lifecycles',
+        productionReady: 'Powering PingCode enterprise products in production for years',
+        fullFeatured: 'Preloading, sandbox isolation, app communication, and component rendering',
+        featuresTitle: 'A micro frontend framework built for complex enterprise applications',
+        featuresDescription:
+            'From route synchronization to style isolation, Planet provides the core capabilities for production-grade Angular micro frontends.',
+        startTitle: 'Get up and running in a few lines',
+        startDescription:
+            'Install @worktile/planet and follow the guide to register your main application and sub-applications, then start building Angular micro frontends.',
+        gettingStarted: 'Getting Started',
+        gettingStartedText: 'Build your first Planet micro frontend application from scratch',
+        concepts: 'Core Concepts',
+        conceptsText: "Learn about Planet's architecture and use cases",
+        examples: 'Live Examples',
+        examplesText: 'Explore a fully featured example application'
+    }
+};
+
 @Component({
     selector: 'planet-home',
     standalone: true,
@@ -48,15 +83,15 @@ import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/t
                     <div class="planet-hero__highlights">
                         <div class="planet-highlight">
                             <strong>Angular Native</strong>
-                            <span>与 Angular 路由、依赖注入和生命周期深度集成</span>
+                            <span>{{ copy().angularNative }}</span>
                         </div>
                         <div class="planet-highlight">
                             <strong>Production Ready</strong>
-                            <span>支撑 PingCode 企业级产品稳定上线多年</span>
+                            <span>{{ copy().productionReady }}</span>
                         </div>
                         <div class="planet-highlight">
                             <strong>Full Featured</strong>
-                            <span>预加载、沙箱隔离、应用通信与组件渲染</span>
+                            <span>{{ copy().fullFeatured }}</span>
                         </div>
                     </div>
                 </div>
@@ -66,9 +101,9 @@ import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/t
                 <section class="planet-features">
                     <div class="planet-section-header">
                         <span class="planet-section-eyebrow">Why Planet</span>
-                        <h2 class="planet-section-title">为复杂企业级应用而生的微前端框架</h2>
+                        <h2 class="planet-section-title">{{ copy().featuresTitle }}</h2>
                         <p class="planet-section-description">
-                            从路由同步到样式隔离，Planet 提供构建生产级 Angular 微前端架构所需的核心能力。
+                            {{ copy().featuresDescription }}
                         </p>
                     </div>
                     <div class="planet-features__grid">
@@ -89,9 +124,9 @@ import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/t
                 <div class="planet-start__card">
                     <div class="planet-start__content">
                         <span class="planet-section-eyebrow">Get Started</span>
-                        <h2 class="planet-section-title">几行配置，快速接入</h2>
+                        <h2 class="planet-section-title">{{ copy().startTitle }}</h2>
                         <p class="planet-section-description">
-                            安装 @worktile/planet，按照指南完成主应用与子应用的注册，即可开始体验 Angular 微前端开发。
+                            {{ copy().startDescription }}
                         </p>
                         @if (contentUrl(); as url) {
                             <div class="planet-start__docs">
@@ -100,19 +135,19 @@ import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/t
                         }
                     </div>
                     <div class="planet-start__links">
-                        <a class="planet-link-card" href="/guides/getting-started">
-                            <span class="planet-link-card__label">快速开始</span>
-                            <span class="planet-link-card__text">从零搭建第一个 Planet 微前端应用</span>
+                        <a class="planet-link-card" [href]="docLink('guides/getting-started')">
+                            <span class="planet-link-card__label">{{ copy().gettingStarted }}</span>
+                            <span class="planet-link-card__text">{{ copy().gettingStartedText }}</span>
                             <span class="planet-link-card__arrow">→</span>
                         </a>
-                        <a class="planet-link-card" href="/guides/intro">
-                            <span class="planet-link-card__label">核心概念</span>
-                            <span class="planet-link-card__text">了解 Planet 的架构设计与使用场景</span>
+                        <a class="planet-link-card" [href]="docLink('guides/intro')">
+                            <span class="planet-link-card__label">{{ copy().concepts }}</span>
+                            <span class="planet-link-card__text">{{ copy().conceptsText }}</span>
                             <span class="planet-link-card__arrow">→</span>
                         </a>
                         <a class="planet-link-card" href="http://planet-examples.ngnice.com" target="_blank" rel="noopener">
-                            <span class="planet-link-card__label">在线示例</span>
-                            <span class="planet-link-card__text">查看包含完整功能的示例应用</span>
+                            <span class="planet-link-card__label">{{ copy().examples }}</span>
+                            <span class="planet-link-card__text">{{ copy().examplesText }}</span>
                             <span class="planet-link-card__arrow">→</span>
                         </a>
                     </div>
@@ -126,6 +161,8 @@ import { ContentViewer, Footer, HeroAction, injectViewContext } from '@docgeni/t
 export class PlanetHome {
     readonly view = injectViewContext();
     readonly homeMeta = this.view.homeMeta;
+
+    readonly copy = computed(() => (this.view.locale() === 'en-us' ? HOME_COPY['en-us'] : HOME_COPY['zh-cn']));
 
     readonly heroTitle = computed(() => this.view.homeMeta()?.hero?.title ?? 'Planet');
     readonly heroDescription = computed(() => this.view.homeMeta()?.hero?.description ?? '');
@@ -151,6 +188,11 @@ export class PlanetHome {
         const contentPath = this.view.homeMeta()?.contentPath;
         return contentPath ? this.view.getAssetsContentPath(contentPath) : null;
     });
+
+    docLink(path: string): string {
+        const prefix = this.view.isDefaultLocale() ? '' : `/${this.view.locale()}`;
+        return `${prefix}/${path}`;
+    }
 
     isPrimaryAction(action: HeroAction): boolean {
         return !action.btnType?.startsWith('outline');
