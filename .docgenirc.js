@@ -5,6 +5,16 @@ module.exports = {
     title: 'Planet',
     description: '微前端解决方案',
     docsDir: 'docs',
+    locales: [
+        {
+            key: 'zh-cn',
+            name: '中文'
+        },
+        {
+            key: 'en-us',
+            name: 'English'
+        }
+    ],
     defaultLocale: 'zh-cn',
     repoUrl: 'https://github.com/worktile/ngx-planet',
     logoUrl: 'assets/images/planet.png',
@@ -28,7 +38,12 @@ module.exports = {
         {
             title: '示例',
             path: 'http://planet-examples.ngnice.com',
-            isExternal: true
+            isExternal: true,
+            locales: {
+                'en-us': {
+                    title: 'Examples'
+                }
+            }
         },
         {
             title: 'GitHub',
