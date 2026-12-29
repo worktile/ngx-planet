@@ -1,6 +1,7 @@
 ---
 title: v17 升级指南
 order: 1000
+hidden: true
 ---
 
 ## 开始之前
